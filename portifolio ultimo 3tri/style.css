@@ -1,0 +1,106 @@
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #f5f5f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #ff6347;
+    text-align: center;
+    padding: 40px 0;
+}
+
+header h1 {
+    font-size: 3em;
+    color: #fff;
+}
+
+header p {
+    font-size: 1.2em;
+    color: #fff;
+    margin-top: 10px;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px;
+}
+
+/* Cartões / Janelas */
+.card {
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 280px;
+    height: 320px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Cores diferentes para cada tema */
+#acessibilidade { background-color: #ffdd57; }
+#projeto-vida { background-color: #1e90ff; }
+#seguranca-digital { background-color: #32cd32; }
+#inteligencia-artificial { background-color: #9370db; }
+#tecnicas-computacionais { background-color: #ff6347; }
+#introducao-python { background-color: #20b2aa; } /* teal */
+#ciencia-dados { background-color: #ff8c00; } /* dark orange */
+
+.card .content {
+    padding: 20px;
+    color: #fff;
+}
+
+.card h2 {
+    font-size: 1.6em;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 1.1em;
+    margin-bottom: 20px;
+}
+
+/* Botão estilo */
+a.btn {
+    display: inline-block;
+    background-color: #fff;
+    color: #333;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+a.btn:hover {
+    background-color: #333;
+    color: #fff;
+}
+
+footer {
+    text-align: center;
+    background-color: #333;
+    color: #fff;
+    padding: 20px;
+    margin-top: 40px;
+}
